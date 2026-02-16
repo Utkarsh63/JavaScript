@@ -1,0 +1,54 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+  <title>Prompt Calculator</title>
+</head>
+<body>
+  <h2>Calculator</h2>
+  <p id="result"></p>
+
+  <script>
+    // Take inputs using prompt
+    let num1 = parseFloat(prompt("Enter first number:"));
+    let num2 = parseFloat(prompt("Enter second number:"));
+    let op = prompt("Enter operator (+, -, *, /):");
+
+    let res;
+
+    // Perform operation
+    if (op === "+") {
+      res = num1 + num2;
+    } else if (op === "-") {
+      res = num1 - num2;
+    } else if (op === "*") {
+      res = num1 * num2;
+    } else if (op === "/") {
+      if (num2 !== 0) {
+        res = num1 / num2;
+      } else {
+        res = "Error: Division by zero!";
+      }
+    } else {
+      res = "Invalid operator!";
+    }
+
+    // Show result directly on screen
+    document.getElementById("result").innerHTML = res;
+  </script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html>
+<body>
+  <h2 id="demo">Hello</h2>
+  <button onclick="changeText()">Click Me</button>
+
+  <script>
+    function changeText() {
+      document.getElementById("demo").innerHTML = "Text changed using DOM!";
+    }
+  </script>
+</body>
+</html>
